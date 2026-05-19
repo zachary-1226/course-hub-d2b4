@@ -1,0 +1,11 @@
+[tool.poetry]
+name = "course-hub"
+version = "1.0.0"
+description = "A simple and elegant Course Management system designed for personal business use."
+authors = ["Zachary <zachary@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+django = "^5.0.2"
+pillow = "^10.2.0"
+django-ckeditor = "^6.7.1"
